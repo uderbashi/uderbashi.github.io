@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en-GB">
 
 <head>
   <meta charset="UTF-8">
@@ -53,7 +53,7 @@
           
         </div>
 
-        <button class="info_more-btn" data-sidebar-btn aria-label="Show contacts" aria-expanded="false" aria-controls="profile-contacts">
+        <button class="sidebar-toggle" data-sidebar-btn aria-label="Show contacts" aria-expanded="false" aria-controls="profile-contacts">
           <span>Show Contacts</span>
 
           <ion-icon name="chevron-down"></ion-icon>
@@ -61,7 +61,7 @@
 
       </div>
 
-      <div class="sidebar-info_more" id="profile-contacts">
+      <div class="sidebar-contacts" id="profile-contacts">
 
         <div class="separator"></div>
 
@@ -156,7 +156,7 @@
         <ul class="navbar-list">
 
           <li class="navbar-item">
-            <button class="navbar-link  active" data-nav-link="about" aria-current="page">About Me</button>
+            <button class="navbar-link active" data-nav-link="about" aria-current="page">About Me</button>
           </li>
 
           <li class="navbar-item">
@@ -187,19 +187,19 @@
         - #about
       -->
 
-      <article class="about  active" data-page="about">
+      <article class="page about active" data-page="about">
 
         <header>
-          <h2 class="h2 article-title">About me</h2>
+          <h2 class="h2 article-title">About Me</h2>
         </header>
 
-        <section class="about-text">
+        <section class="content-section intro-text">
           <p>
-            I am a computer engineer who enjoys a good challenge. Asking “why?” and “why not?” is what keeps me curious and fuels my drive to achieve. I enjoy breaking messy problems down and turning them into step-by-step solutions. Not knowing is never an issue, I can learn fast and thoroughly.
+            I am a computer engineer who enjoys a good challenge. Asking “why?” and “why not?” is what keeps me curious and fuels my drive to achieve. I enjoy breaking messy problems down and turning them into step-by-step solutions. Not knowing is never an issue; I can learn fast and thoroughly.
           </p>
 
           <p>
-            During my childhood I enjoyed building different structures from Lego, seeing simple blocks put together to create something marvellous was appealing to me. And a similar feeling came back to me during uni when I found that writing simple code statements felt right home. So give me a complex challenge, and I'll gnaw at it until something elegant surfaces.
+            During my childhood, I enjoyed building different structures from Lego. Seeing simple blocks put together to create something marvellous was appealing to me. And a similar feeling came back to me during uni when I found that writing simple code statements felt right at home. So give me a complex challenge, and I'll gnaw at it until something elegant surfaces.
           </p>
         </section>
 
@@ -208,78 +208,70 @@
           - service
         -->
 
-        <section class="service">
+        <section class="content-section">
 
-          <h3 class="h3 service-title">What I like doing</h3>
+          <h3 class="h3 section-title">What I Like Doing</h3>
 
-          <ul class="service-list">
+          <ul class="card-grid">
 
-            <li class="service-item">
+            <li class="feature-card card">
 
-              <div class="service-icon-box">
-                <div class="icon-do">
-                  <ion-icon name="eye-outline"></ion-icon>
-                </div>
+              <div class="feature-icon">
+                <ion-icon name="eye-outline"></ion-icon>
               </div>
 
-              <div class="service-content-box">
-                <h4 class="h4 service-item-title">Computer Vision</h4>
+              <div class="feature-content">
+                <h4 class="h4 card-title">Computer Vision</h4>
 
-                <p class="service-item-text">
-                  Be it analysis of satellite imagery, analysis of wood grain on planks, or making sure the assembly of skis was correct; I find joy in turning what a camera sees into into a system that helps us make sense of our sorroundings.
+                <p class="card-text">
+                  Be it analysis of satellite imagery, analysis of wood grain on planks, or making sure the assembly of skis was correct; I find joy in turning what a camera sees into a system that helps us make sense of our surroundings.
                 </p>
               </div>
 
             </li>
 
-            <li class="service-item">
+            <li class="feature-card card">
 
-              <div class="service-icon-box">
-                <div class="icon-do">
-                  <ion-icon name="analytics-outline"></ion-icon>
-                </div>
+              <div class="feature-icon">
+                <ion-icon name="pie-chart-outline"></ion-icon>
               </div>
 
-              <div class="service-content-box">
-                <h4 class="h4 service-item-title">AI &amp; Machine Learning</h4>
+              <div class="feature-content">
+                <h4 class="h4 card-title">AI &amp; Machine Learning</h4>
 
-                <p class="service-item-text">
+                <p class="card-text">
                   I am impressed with the strides AI has taken, and I can see the future with the tools and systems built around it. A future shaped by people who know how to use it well, and not forget that the engineer is still the pilot.
                 </p>
               </div>
 
             </li>
 
-            <li class="service-item">
+            <li class="feature-card card">
 
-              <div class="service-icon-box">
-                <div class="icon-do">
-                  <ion-icon name="color-palette-outline"></ion-icon>
-                </div>
+              <div class="feature-icon">
+                <ion-icon name="git-network-outline"></ion-icon>
               </div>
 
-              <div class="service-content-box">
-                <h4 class="h4 service-item-title">System Architecture</h4>
+              <div class="feature-content">
+                <h4 class="h4 card-title">System Architecture</h4>
 
-                <p class="service-item-text">
+                <p class="card-text">
                   Module by module: that is how a great solution is built. I enjoy finding the steady steps which lead to the abstractions and components which stand alone, yet come together naturally, and I see a system's internal design as a form of art.
                 </p>
               </div>
 
             </li>
 
-            <li class="service-item">
+            <li class="feature-card card">
 
-              <div class="service-icon-box">
-                <div class="icon-do">
-                  <ion-icon name="hardware-chip-outline"></ion-icon>
-                </div>
+              <div class="feature-icon">
+                <ion-icon name="hardware-chip-outline"></ion-icon>
               </div>
 
-              <div class="service-content-box">
-                <h4 class="h4 service-item-title">Embedded Systems</h4>
+              <div class="feature-content">
+                <h4 class="h4 card-title">Embedded Systems</h4>
 
-                <p class="service-item-text">
+                <p class="card-text">
                   We all use abstractions daily, but we rarely think about how all the libraries, smart gadgets, and computer components work. That's the pride of the unknown hero, making people's lives run without them even noticing.
                 </p>
               </div>
@@ -290,60 +282,54 @@
 
         </section>
 
-        <section class="service">
+        <section class="content-section">
 
-          <h3 class="h3 service-title">Environments Where I Thrive</h3>
+          <h3 class="h3 section-title">Environments Where I Thrive</h3>
 
-          <ul class="service-list">
+          <ul class="card-grid">
 
-            <li class="service-item">
+            <li class="feature-card card">
 
-              <div class="service-icon-box">
-                <div class="icon-do">
-                  <ion-icon name="bulb-outline"></ion-icon>
-                </div>
+              <div class="feature-icon">
+                <ion-icon name="bulb-outline"></ion-icon>
               </div>
 
-              <div class="service-content-box">
-                <h4 class="h4 service-item-title">Innovative</h4>
+              <div class="feature-content">
+                <h4 class="h4 card-title">Innovative</h4>
 
-                <p class="service-item-text">
+                <p class="card-text">
                   Where research flows into development. Where ideas don't get stale. Where thinking outside the box is a virtue.
                 </p>
               </div>
 
             </li>
 
-            <li class="service-item">
+            <li class="feature-card card">
 
-              <div class="service-icon-box">
-                <div class="icon-do">
-                  <ion-icon name="people-outline"></ion-icon>
-                </div>
+              <div class="feature-icon">
+                <ion-icon name="people-outline"></ion-icon>
               </div>
 
-              <div class="service-content-box">
-                <h4 class="h4 service-item-title">Collaborative</h4>
+              <div class="feature-content">
+                <h4 class="h4 card-title">Collaborative</h4>
 
-                <p class="service-item-text">
+                <p class="card-text">
                   Where I can learn from colleagues and share what I know in return. Where asking when not knowing is never a sin.
                 </p>
               </div>
 
             </li>
 
-            <li class="service-item">
+            <li class="feature-card card">
 
-              <div class="service-icon-box">
-                <div class="icon-do">
-                  <ion-icon name="flask-outline"></ion-icon>
-                </div>
+              <div class="feature-icon">
+                <ion-icon name="flask-outline"></ion-icon>
               </div>
 
-              <div class="service-content-box">
-                <h4 class="h4 service-item-title">Empirical</h4>
+              <div class="feature-content">
+                <h4 class="h4 card-title">Empirical</h4>
 
-                <p class="service-item-text">
+                <p class="card-text">
                   Where ideas survive based on evidence. Where the state-of-the-art is pursued. Where excellence is sought.
                 </p>
               </div>
@@ -364,7 +350,7 @@
         - #résumé
       -->
 
-      <article class="resume" data-page="résumé">
+      <article class="page resume" data-page="résumé">
 
         <header>
           <h2 class="h2 article-title">Résumé</h2>
@@ -374,7 +360,7 @@
 
           <div class="title-wrapper">
             <div class="icon-box">
-              <ion-icon name="bag-sharp"></ion-icon>
+              <ion-icon name="briefcase-outline"></ion-icon>
             </div>
 
             <h3 class="h3">Experience</h3>
@@ -384,9 +370,9 @@
             <li class="timeline-item">
 
               <h4 class="h4 timeline-item-title">Researcher</h4>
-              <h5 class="h5 timeline-item-title"><i>Jožef Stefan Institute - E8</i></h5>
+              <p class="timeline-item-subtitle">Jožef Stefan Institute - E8</p>
 
-              <span>Oct 2025 — Jan 2027</span>
+              <span class="timeline-date">Oct 2025 — Jan 2027</span>
 
               <ul class="timeline-text experience-achievements">
                 <li>Developed MSLitQA, a pipeline for generating question-answer datasets from materials science literature.</li>
@@ -409,14 +395,14 @@
                   </p>
 
                   <p class="timeline-text">
-                    This work led to MSLitQA, the subject of my first-author paper accepted and presented at IEEE BigData 2026. The code is available in the <a href="https://github.com/ijsderbashi/MSLitQA">MSLitQA repository</a>. My master's thesis investigates the broader question of knowledge transfer from scientific literature to LLMs.
+                    This work led to MSLitQA, the subject of my first-author paper accepted and presented at IEEE BigData 2026. The code is available in the <a class="text-link" href="https://github.com/ijsderbashi/MSLitQA">MSLitQA repository</a>. My master's thesis investigates the broader question of knowledge transfer from scientific literature to LLMs.
                   </p>
                 </div>
 
               </details>
 
-              <div class="experience-technologies">
-                <p class="timeline-text">Key Technologies</p>
+              <div class="technology-list">
+                <p class="technology-label">Key Technologies</p>
                 <ul class="technology-tags">
                   <li>Python</li>
                   <li>PyTorch</li>
@@ -431,9 +417,9 @@
             <li class="timeline-item">
 
               <h4 class="h4 timeline-item-title">System Architect</h4>
-              <h5 class="h5 timeline-item-title"><i>Lords of the Boards</i></h5>
+              <p class="timeline-item-subtitle">Lords of the Boards</p>
 
-              <span>Aug 2024 — Oct 2025</span>
+              <span class="timeline-date">Aug 2024 — Oct 2025</span>
 
               <ul class="timeline-text experience-achievements">
                 <li>Designed a modular industrial wood-scanner architecture from its initial concept through the transition to production testing.</li>
@@ -462,8 +448,8 @@
 
               </details>
 
-              <div class="experience-technologies">
-                <p class="timeline-text">Key Technologies</p>
+              <div class="technology-list">
+                <p class="technology-label">Key Technologies</p>
                 <ul class="technology-tags">
                   <li>UML</li>
                   <li>Python</li>
@@ -480,9 +466,9 @@
             <li class="timeline-item">
 
               <h4 class="h4 timeline-item-title">Computer Vision Software Engineer</h4>
-              <h5 class="h5 timeline-item-title"><i>Trilobit</i></h5>
+              <p class="timeline-item-subtitle">Trilobit</p>
 
-              <span>Mar 2023 — Jul 2025</span>
+              <span class="timeline-date">Mar 2023 — Jul 2025</span>
 
               <ul class="timeline-text experience-achievements">
                 <li>Deployed five industrial computer vision systems for quality control and measurement, one of them independently.</li>
@@ -511,8 +497,8 @@
 
               </details>
 
-              <div class="experience-technologies">
-                <p class="timeline-text">Key Technologies</p>
+              <div class="technology-list">
+                <p class="technology-label">Key Technologies</p>
                 <ul class="technology-tags">
                   <li>Lua</li>
                   <li>C++</li>
@@ -529,16 +515,16 @@
             <li class="timeline-item">
 
               <h4 class="h4 timeline-item-title">Embedded Software Engineering Intern</h4>
-              <h5 class="h5 timeline-item-title"><i>Miltera Electronics and Software Technologies</i></h5>
+              <p class="timeline-item-subtitle">Miltera Electronics and Software Technologies</p>
 
-              <span>Apr 2022 — Jun 2022</span>
+              <span class="timeline-date">Apr 2022 — Jun 2022</span>
 
-              <p class="timeline-text">
-                &bull; Developed register management system used by 350+ modules for device-wide state management<br>
-                &bull; Enabled communication across heterogeneous sensor modules<br>
-              </p>
-              <div class="experience-technologies">
-                <p class="timeline-text">Key Technologies</p>
+              <ul class="timeline-text experience-achievements">
+                <li>Developed register management system used by 350+ modules for device-wide state management</li>
+                <li>Enabled communication across heterogeneous sensor modules</li>
+              </ul>
+              <div class="technology-list">
+                <p class="technology-label">Key Technologies</p>
                 <ul class="technology-tags">
                   <li>C</li>
                   <li>C++</li>
@@ -555,16 +541,16 @@
             <li class="timeline-item">
 
               <h4 class="h4 timeline-item-title">Mobile Development Intern</h4>
-              <h5 class="h5 timeline-item-title"><i>Codefirst Software Technologies</i></h5>
+              <p class="timeline-item-subtitle">Codefirst Software Technologies</p>
 
-              <span>Feb 2022 — Apr 2022</span>
+              <span class="timeline-date">Feb 2022 — Apr 2022</span>
 
-              <p class="timeline-text">
-                &bull; Built initial Flutter app for insurance field agents (claims documentation)<br>
-                &bull; Progress led to team expansion (1 → 4 devs) and project prioritization<br>
-              </p>
-              <div class="experience-technologies">
-                <p class="timeline-text">Key Technologies</p>
+              <ul class="timeline-text experience-achievements">
+                <li>Built initial Flutter app for insurance field agents (claims documentation)</li>
+                <li>Progress led to team expansion (1 → 4 devs) and project prioritisation</li>
+              </ul>
+              <div class="technology-list">
+                <p class="technology-label">Key Technologies</p>
                 <ul class="technology-tags">
                   <li>Flutter</li>
                   <li>REST API</li>
@@ -579,17 +565,17 @@
             <li class="timeline-item">
 
               <h4 class="h4 timeline-item-title">Remote Sensing Research Intern</h4>
-              <h5 class="h5 timeline-item-title"><i>Gebze Technical University</i></h5>
+              <p class="timeline-item-subtitle">Gebze Technical University</p>
 
-              <span>Jun 2019 — Jan 2022</span>
+              <span class="timeline-date">Jun 2019 — Jan 2022</span>
 
-              <p class="timeline-text">
-                Worked in the Remote Sensing Laboratory with Prof. Erchan Aptoula. <br>
-                &bull; Developed models for satellite land cover mapping (Houston + Sentinel datasets)<br>
-                &bull; First-authored two IEEE conference papers on hyperspectral image classification, contributing to literature review, method design, implementation and initial manuscript drafting.
-              </p>
-              <div class="experience-technologies">
-                <p class="timeline-text">Key Technologies</p>
+              <p class="timeline-text">Worked in the Remote Sensing Laboratory with Prof. Erchan Aptoula.</p>
+              <ul class="timeline-text experience-achievements">
+                <li>Developed models for satellite land cover mapping (Houston + Sentinel datasets)</li>
+                <li>First-authored two IEEE conference papers on hyperspectral image classification, contributing to literature review, method design, implementation and initial manuscript drafting.</li>
+              </ul>
+              <div class="technology-list">
+                <p class="technology-label">Key Technologies</p>
                 <ul class="technology-tags">
                   <li>Java</li>
                   <li>Weka</li>
@@ -613,7 +599,7 @@
 
           <div class="title-wrapper">
             <div class="icon-box">
-              <ion-icon name="book"></ion-icon>
+              <ion-icon name="school-outline"></ion-icon>
             </div>
 
             <h3 class="h3">Education</h3>
@@ -625,10 +611,10 @@
 
               <h4 class="h4 timeline-item-title">Jožef Stefan International Postgraduate School</h4>
 
-              <span>2025 — 2027</span>
+              <span class="timeline-date">2025 — 2027</span>
 
               <p class="timeline-text">
-                Master's of Informatics and Communication Technologies
+                Master's in Informatics and Communication Technologies
               </p>
               <p class="timeline-text">Master's thesis submitted; awaiting defence.</p>
 
@@ -638,7 +624,7 @@
 
               <h4 class="h4 timeline-item-title">Gebze Technical University</h4>
 
-              <span>2017 — 2022</span>
+              <span class="timeline-date">2017 — 2022</span>
 
               <p class="timeline-text">
                 BSc Computer Engineering (Cum Laude)
@@ -661,67 +647,59 @@
       -->
 
 
-      <article class="portfolio skills" data-page="skills">
+      <article class="page skills" data-page="skills">
 
         <header>
           <h2 class="h2 article-title">Skills</h2>
         </header>
 
-        <section class="skill service">
+        <section class="content-section">
 
-          <h3 class="h3 skills-title">Core Expertise</h3>
+          <h3 class="h3 section-title">Core Expertise</h3>
 
-          <ul class="service-list">
+          <ul class="card-grid">
 
-            <li class="service-item">
-              <div class="service-icon-box">
-                <div class="icon-do">
-                  <ion-icon name="eye-outline" aria-hidden="true"></ion-icon>
-                </div>
+            <li class="feature-card card">
+              <div class="feature-icon">
+                <ion-icon name="eye-outline" aria-hidden="true"></ion-icon>
               </div>
 
-              <div class="service-content-box">
-                <h4 class="h4 service-item-title">Computer Vision</h4>
-                <p class="service-item-text">Algorithm design for industrial vision, quality inspection and system integration.</p>
+              <div class="feature-content">
+                <h4 class="h4 card-title">Computer Vision</h4>
+                <p class="card-text">Algorithm design for industrial vision, quality inspection and system integration.</p>
               </div>
             </li>
 
-            <li class="service-item">
-              <div class="service-icon-box">
-                <div class="icon-do">
-                  <ion-icon name="analytics-outline" aria-hidden="true"></ion-icon>
-                </div>
+            <li class="feature-card card">
+              <div class="feature-icon">
+                <ion-icon name="pie-chart-outline" aria-hidden="true"></ion-icon>
               </div>
 
-              <div class="service-content-box">
-                <h4 class="h4 service-item-title">AI &amp; Machine Learning</h4>
-                <p class="service-item-text">Problem formulation, experimental research and evaluation of AI and machine learning systems.</p>
+              <div class="feature-content">
+                <h4 class="h4 card-title">AI &amp; Machine Learning</h4>
+                <p class="card-text">Problem formulation, experimental research and evaluation of AI and machine learning systems.</p>
               </div>
             </li>
 
-            <li class="service-item">
-              <div class="service-icon-box">
-                <div class="icon-do">
-                  <ion-icon name="color-palette-outline" aria-hidden="true"></ion-icon>
-                </div>
+            <li class="feature-card card">
+              <div class="feature-icon">
+                <ion-icon name="git-network-outline" aria-hidden="true"></ion-icon>
               </div>
 
-              <div class="service-content-box">
-                <h4 class="h4 service-item-title">System Architecture</h4>
-                <p class="service-item-text">Requirements analysis, system architecture and modular software design.</p>
+              <div class="feature-content">
+                <h4 class="h4 card-title">System Architecture</h4>
+                <p class="card-text">Requirements analysis, system architecture and modular software design.</p>
               </div>
             </li>
 
-            <li class="service-item">
-              <div class="service-icon-box">
-                <div class="icon-do">
-                  <ion-icon name="hardware-chip-outline" aria-hidden="true"></ion-icon>
-                </div>
+            <li class="feature-card card">
+              <div class="feature-icon">
+                <ion-icon name="hardware-chip-outline" aria-hidden="true"></ion-icon>
               </div>
 
-              <div class="service-content-box">
-                <h4 class="h4 service-item-title">Embedded Systems</h4>
-                <p class="service-item-text">Embedded software and communication between heterogeneous sensor modules.</p>
+              <div class="feature-content">
+                <h4 class="h4 card-title">Embedded Systems</h4>
+                <p class="card-text">Embedded software and communication between heterogeneous sensor modules.</p>
               </div>
             </li>
 
@@ -729,14 +707,17 @@
 
         </section>
 
-        <section class="skill service">
+        <section class="content-section">
 
-          <h3 class="h3 skills-title">Technologies</h3>
+          <h3 class="h3 section-title">Technologies</h3>
 
-          <ul class="service-list">
+          <ul class="card-grid">
 
-            <li class="service-item technology-card">
-              <h4 class="h4 service-item-title">Programming</h4>
+            <li class="card technology-card">
+              <h4 class="h4 card-title">
+                <ion-icon name="code-slash-outline" aria-hidden="true"></ion-icon>
+                <span>Programming</span>
+              </h4>
               <ul class="technology-tags">
                 <li>Python</li>
                 <li>C</li>
@@ -749,8 +730,11 @@
               </ul>
             </li>
 
-            <li class="service-item technology-card">
-              <h4 class="h4 service-item-title">AI &amp; ML</h4>
+            <li class="card technology-card">
+              <h4 class="h4 card-title">
+                <ion-icon name="pie-chart-outline" aria-hidden="true"></ion-icon>
+                <span>AI &amp; Machine Learning</span>
+              </h4>
               <ul class="technology-tags">
                 <li>PyTorch</li>
                 <li>Hugging Face</li>
@@ -759,8 +743,11 @@
               </ul>
             </li>
 
-            <li class="service-item technology-card">
-              <h4 class="h4 service-item-title">Computer Vision</h4>
+            <li class="card technology-card">
+              <h4 class="h4 card-title">
+                <ion-icon name="eye-outline" aria-hidden="true"></ion-icon>
+                <span>Computer Vision</span>
+              </h4>
               <ul class="technology-tags">
                 <li>OpenCV</li>
                 <li>HALCON</li>
@@ -769,8 +756,11 @@
               </ul>
             </li>
 
-            <li class="service-item technology-card">
-              <h4 class="h4 service-item-title">MLOps &amp; Infrastructure</h4>
+            <li class="card technology-card">
+              <h4 class="h4 card-title">
+                <ion-icon name="server-outline" aria-hidden="true"></ion-icon>
+                <span>MLOps &amp; Infrastructure</span>
+              </h4>
               <ul class="technology-tags">
                 <li>MLflow</li>
                 <li>SLURM</li>
@@ -780,8 +770,11 @@
               </ul>
             </li>
 
-            <li class="service-item technology-card">
-              <h4 class="h4 service-item-title">Systems &amp; Tools</h4>
+            <li class="card technology-card">
+              <h4 class="h4 card-title">
+                <ion-icon name="terminal-outline" aria-hidden="true"></ion-icon>
+                <span>Systems &amp; Tools</span>
+              </h4>
               <ul class="technology-tags">
                 <li>Linux</li>
                 <li>Git</li>
@@ -790,8 +783,11 @@
               </ul>
             </li>
 
-            <li class="service-item technology-card">
-              <h4 class="h4 service-item-title">Application Development</h4>
+            <li class="card technology-card">
+              <h4 class="h4 card-title">
+                <ion-icon name="apps-outline" aria-hidden="true"></ion-icon>
+                <span>Application Development</span>
+              </h4>
               <ul class="technology-tags">
                 <li>Flutter</li>
                 <li>Vue.js</li>
@@ -804,11 +800,11 @@
 
         </section>
 
-        <section class="skill service">
+        <section class="content-section">
 
-          <h3 class="h3 skills-title">Languages</h3>
+          <h3 class="h3 section-title">Languages</h3>
 
-          <dl class="language-list content-card">
+          <dl class="language-list card">
 
             <div class="language-item">
               <dt>Arabic</dt>
@@ -849,17 +845,17 @@
         - #research
       -->
 
-      <article class="research" data-page="research">
+      <article class="page research" data-page="research">
 
         <header>
           <h2 class="h2 article-title">Research</h2>
         </header>
 
-        <section class="service">
-          <h3 class="h3 service-title">Research Interests</h3>
-          <div class="about-text">
+        <section class="content-section">
+          <h3 class="h3 section-title">Research Interests</h3>
+          <div class="intro-text">
             <p>
-              My master's research investigates how knowledge contained in materials science papers can be transferred to large language models. It includes the construction of question-answer datasets from scientific literature and experiments comparing retrieval-augmented generation with fine-tuning. <a href="https://github.com/ijsderbashi/MSLitQA">MSLitQA</a> provides the dataset-generation component of this work, and my experiments involve Gemma 3 and Qwen3.5.
+              My master's research investigates how knowledge contained in materials science papers can be transferred to large language models. It includes the construction of question-answer datasets from scientific literature and experiments comparing retrieval-augmented generation with fine-tuning. <a class="text-link" href="https://github.com/ijsderbashi/MSLitQA">MSLitQA</a> provides the dataset-generation component of this work, and my experiments involve Gemma 3 and Qwen3.5.
             </p>
 
             <p>
@@ -867,7 +863,7 @@
             </p>
 
             <p>
-              Take a look at my <a href="https://orcid.org/0000-0001-6382-7310">ORCID profile</a> for more about my research.
+              Take a look at my <a class="text-link" href="https://orcid.org/0000-0001-6382-7310">ORCID profile</a> for more about my research.
             </p>
           </div>
         </section>
@@ -876,7 +872,7 @@
 
           <div class="title-wrapper">
             <div class="icon-box">
-              <ion-icon name="book"></ion-icon>
+              <ion-icon name="document-text-outline"></ion-icon>
             </div>
 
             <h3 class="h3">Publications</h3>
@@ -892,7 +888,7 @@
               <p class="timeline-text">
                 A pipeline for constructing question-answer data from full-text materials science papers, including literature collection, data generation, cleaning and retrieval-based evaluation.
               </p>
-              <p class="timeline-text">Code: <a href="https://github.com/ijsderbashi/MSLitQA">MSLitQA</a></p>
+              <p class="timeline-text">Code: <a class="text-link" href="https://github.com/ijsderbashi/MSLitQA">MSLitQA</a></p>
             </li>
 
             <li class="timeline-item">
@@ -902,7 +898,7 @@
               <p class="timeline-text">
                 A hyperspectral image classification approach that incorporates scale-based attention alongside spectral and spatial attention.
               </p>
-              <p class="timeline-text">DOI: <a href="https://doi.org/10.1109/SIU55565.2022.9864719">10.1109/SIU55565.2022.9864719</a></p>
+              <p class="timeline-text">DOI: <a class="text-link" href="https://doi.org/10.1109/SIU55565.2022.9864719">10.1109/SIU55565.2022.9864719</a></p>
             </li>
 
             <li class="timeline-item">
@@ -912,7 +908,7 @@
               <p class="timeline-text">
                 A hyperspectral image classification method using histogram-based descriptions of tree paths to construct attribute profiles without relying on fixed thresholds.
               </p>
-              <p class="timeline-text">DOI: <a href="https://doi.org/10.1109/M2GARSS47143.2020.9105213">10.1109/M2GARSS47143.2020.9105213</a></p>
+              <p class="timeline-text">DOI: <a class="text-link" href="https://doi.org/10.1109/M2GARSS47143.2020.9105213">10.1109/M2GARSS47143.2020.9105213</a></p>
             </li>
 
           </ol>
@@ -929,13 +925,13 @@
         - #projects
       -->
 
-      <article class="blog" data-page="projects">
+      <article class="page beyond-work" data-page="projects">
 
         <header>
           <h2 class="h2 article-title">Outside of Work</h2>
         </header>
 
-        <section class="about-text">
+        <section class="content-section intro-text">
           <p>
             Outside my professional and research work, I enjoy building things out of curiosity, being involved in the communities around me, and occasionally trying something completely different.
           </p>
@@ -945,7 +941,7 @@
 
           <div class="title-wrapper">
             <div class="icon-box">
-              <ion-icon name="bag-add-sharp"></ion-icon>
+              <ion-icon name="people-outline"></ion-icon>
             </div>
 
             <h3 class="h3">Community &amp; Volunteering</h3>
@@ -957,10 +953,10 @@
 
               <h4 class="h4 timeline-item-title">Student Council — Jožef Stefan International Postgraduate School</h4>
 
-              <span>2025 — 2027</span>
+              <span class="timeline-date">2025 — 2027</span>
 
               <p class="timeline-text">
-                I am a member of the Student Council and the student representative on the Habilitation Committee. My role is to  prepare student opinions as part of academic appointment and promotion procedures.
+                I am a member of the Student Council and the student representative on the Habilitation Committee. My role is to prepare student opinions as part of academic appointment and promotion procedures.
               </p>
 
             </li>
@@ -969,7 +965,7 @@
 
               <h4 class="h4 timeline-item-title">Founder and President of the English Conversation Club</h4>
 
-              <span>2017 — 2019</span>
+              <span class="timeline-date">2017 — 2019</span>
 
               <p class="timeline-text">
                 I founded the club at Gebze Technical University to create opportunities for students to practise spoken English. We organised meetings, games and events, and invited speakers from different fields.
@@ -981,7 +977,7 @@
 
               <h4 class="h4 timeline-item-title">Toastmasters Istanbul Asia Club — Member</h4>
 
-              <span>2016 — 2019</span>
+              <span class="timeline-date">2016 — 2019</span>
 
               <p class="timeline-text">
                 I achieved the Competent Communicator level and helped organise club meetings.
@@ -993,7 +989,7 @@
 
               <h4 class="h4 timeline-item-title">Volunteer — Vakifbank Umut Cocuklari Okulu</h4>
 
-              <span>2016 — 2017</span>
+              <span class="timeline-date">2016 — 2017</span>
 
               <p class="timeline-text">
                 Prepared and led activities that helped children practise English in an enjoyable, practical setting.
@@ -1005,144 +1001,153 @@
 
         </section>
 
-        <section class="blog-posts">
+        <section class="content-section projects">
 
-          <h3 class="h3 service-title">Personal Projects</h3>
+          <h3 class="h3 section-title">Personal Projects</h3>
 
-          <ul class="blog-posts-list">
+          <ul class="card-grid">
 
-            <li class="blog-post-item">
-              <a href="https://github.com/uderbashi/Champagne-Tennis-Tournament">
+            <li class="project-item">
+              <a class="card project-link" href="https://github.com/uderbashi/Champagne-Tennis-Tournament">
 
-                <figure class="blog-banner-box">
-                  <img src="./assets/images/tennis.png" alt="Champagne Tennis Tournament" loading="lazy">
+                <figure class="project-banner">
+                  <img src="./assets/images/tennis.png" alt="Champagne Tennis Tournament" width="506" height="337" loading="lazy">
                 </figure>
 
-                <div class="blog-content">
+                <div class="project-content">
 
-                  <div class="blog-meta">
-                    <p class="blog-category">Software</p>
+                  <p class="project-category">Software</p>
+
+                  <h4 class="h4 card-title">Champagne Tennis Tournament</h4>
+
+                  <p class="card-text">
+                    A local tennis club needed software to help them organise a tournament they call "Champagne" (don't ask me why it is called that). The pairings are designed to be balanced, but due to multiple rules for matching it is tough and time-consuming to do manually. I volunteered to do a web app and learned a lot about Vue.js along the way.
+                  </p>
+
+                  <div class="technology-list">
+                    <p class="technology-label">Key Technologies</p>
+                    <ul class="technology-tags">
+                      <li>Vue.js</li>
+                      <li>Node.js</li>
+                    </ul>
                   </div>
-
-                  <h4 class="h3 blog-item-title">Champagne Tennis Tournament</h4>
-
-                  <p class="blog-text">
-                    A local tennis club needed a software to help them organise a tournament they call "Champagne" (don't ask me why it is called that way). The matchings are designed to be balanced, but due to multiple rules for matching it is tough and time consuming to do manually. I volunteered to do a webapp, and learned a lot about Vue.js along the way.
-                  </p>
-
-                  <p class="blog-text">
-                    <i>Key Technologies:</i> Vue.js, Node.js.
-                  </p>
 
                 </div>
 
               </a>
             </li>
 
-            <li class="blog-post-item">
-              <a href="https://github.com/uderbashi/AES_Project">
+            <li class="project-item">
+              <a class="card project-link" href="https://github.com/uderbashi/AES_Project">
 
-                <figure class="blog-banner-box">
-                  <img src="./assets/images/aes.png" alt="The AES Project" loading="lazy">
+                <figure class="project-banner">
+                  <img src="./assets/images/aes.png" alt="The AES Project" width="3000" height="2000" loading="lazy">
                 </figure>
 
-                <div class="blog-content">
+                <div class="project-content">
 
-                  <div class="blog-meta">
-                    <p class="blog-category">Cryptography</p>
+                  <p class="project-category">Cryptography</p>
+
+                  <h4 class="h4 card-title">The AES Project</h4>
+
+                  <p class="card-text">
+                    A project I started to learn new languages by implementing the 128-bit AES algorithm with a basic encryption and decryption interface. It is ongoing for as long as there are programming languages which I would like to learn.
+                  </p>
+
+                  <div class="technology-list">
+                    <p class="technology-label">Key Technologies</p>
+                    <ul class="technology-tags">
+                      <li>Different programming languages</li>
+                    </ul>
                   </div>
-
-                  <h4 class="h3 blog-item-title">The AES Project</h4>
-
-                  <p class="blog-text">
-                    A project I started, where in order to learn about new languages I implement the 128-bit AES algorithm with a basic encryption and decryptiuon interface. It is ongiong as long as there are programming languages which I would like to learn.
-                  </p>
-
-                  <p class="blog-text">
-                    <i>Key Technologies:</i> Different programming languages: see repo for details.
-                  </p>
 
                 </div>
 
               </a>
             </li>
 
-            <li class="blog-post-item">
-              <a href="https://github.com/uderbashi/GTU_Thesis_LaTeX_Template">
+            <li class="project-item">
+              <a class="card project-link" href="https://github.com/uderbashi/GTU_Thesis_LaTeX_Template">
 
-                <figure class="blog-banner-box">
-                  <img src="./assets/images/latex.png" alt="A LaTeX thesis template for GTU" loading="lazy">
+                <figure class="project-banner">
+                  <img src="./assets/images/latex.png" alt="A LaTeX thesis template for GTU" width="3000" height="2000" loading="lazy">
                 </figure>
 
-                <div class="blog-content">
+                <div class="project-content">
 
-                  <div class="blog-meta">
-                    <p class="blog-category">Software</p>
+                  <p class="project-category">Software</p>
+
+                  <h4 class="h4 card-title">A LaTeX thesis template for GTU</h4>
+
+                  <p class="card-text">
+                    After being fed up with the MS Word thesis template my alma mater, Gebze Technical University, provided, I decided to create a LaTeX template instead. It was approved by the department of computer engineering for undergraduate students.
+                  </p>
+                  <div class="technology-list">
+                    <p class="technology-label">Key Technologies</p>
+                    <ul class="technology-tags">
+                      <li>LaTeX</li>
+                    </ul>
                   </div>
-
-                  <h4 class="h3 blog-item-title">A LaTeX thesis template for GTU</h4>
-
-                  <p class="blog-text">
-                    After being fed up with the MSWord thesis template my alma matter, Gebze Technical University, provided, I decided to create a LaTeX template instead. It was approved by the department of computer engineering for undergraduate students.
-                  </p>
-                  <p class="blog-text">
-                    <i>Key Technologies:</i> LaTeX.
-                  </p>
 
                 </div>
 
               </a>
             </li>
 
-            <li class="blog-post-item">
-              <a href="https://github.com/uderbashi/Xoorkle">
+            <li class="project-item">
+              <a class="card project-link" href="https://github.com/uderbashi/Xoorkle">
 
-                <figure class="blog-banner-box">
-                  <img src="./assets/images/xoorkle.png" alt="Xoorkle: an encryption tool" loading="lazy">
+                <figure class="project-banner">
+                  <img src="./assets/images/xoorkle.png" alt="Xoorkle: an encryption tool" width="3000" height="2000" loading="lazy">
                 </figure>
 
-                <div class="blog-content">
+                <div class="project-content">
 
-                  <div class="blog-meta">
-                    <p class="blog-category">Cryptography</p>
-                  </div>
+                  <p class="project-category">Cryptography</p>
 
-                  <h4 class="h3 blog-item-title">Xoorkle: an encryption tool</h4>
+                  <h4 class="h4 card-title">Xoorkle: an encryption tool</h4>
 
-                  <p class="blog-text">
+                  <p class="card-text">
                     Xoorkle is a simple tool for encrypting and decrypting data, based on a simplified version of Xoodyak and Sparkle algorithms.
                   </p>
-                  <p class="blog-text">
-                    <i>Key Technologies:</i> Python.
-                  </p>
+                  <div class="technology-list">
+                    <p class="technology-label">Key Technologies</p>
+                    <ul class="technology-tags">
+                      <li>Python</li>
+                    </ul>
+                  </div>
 
                 </div>
 
               </a>
             </li>
 
-            <li class="blog-post-item">
-              <a href="https://github.com/uderbashi/TimeTable-Generator">
+            <li class="project-item">
+              <a class="card project-link" href="https://github.com/uderbashi/TimeTable-Generator">
 
-                <figure class="blog-banner-box">
-                  <img src="./assets/images/schedule.png" alt="Lecture Timetable Generator" loading="lazy">
+                <figure class="project-banner">
+                  <img src="./assets/images/schedule.png" alt="Lecture Timetable Generator" width="931" height="615" loading="lazy">
                 </figure>
 
-                <div class="blog-content">
+                <div class="project-content">
 
-                  <div class="blog-meta">
-                    <p class="blog-category">Software</p>
-                  </div>
+                  <p class="project-category">Software</p>
 
-                  <h4 class="h3 blog-item-title">Lecture Timetable Generator</h4>
+                  <h4 class="h4 card-title">Lecture Timetable Generator</h4>
 
-                  <p class="blog-text">
+                  <p class="card-text">
                     Developed a program that creates a timetable from parsing a formatted text file, and then created a simple GUI for it, so my siblings would be able to use it.
                   </p>
 
-                  <p class="blog-text">
-                    <i>Key Technologies:</i> Python, Pandas, Matplotlib, PySimpleGUI.
-                  </p>
+                  <div class="technology-list">
+                    <p class="technology-label">Key Technologies</p>
+                    <ul class="technology-tags">
+                      <li>Python</li>
+                      <li>Pandas</li>
+                      <li>Matplotlib</li>
+                      <li>PySimpleGUI</li>
+                    </ul>
+                  </div>
 
                 </div>
 
@@ -1153,43 +1158,43 @@
 
         </section>
 
-        <section class="service">
+        <section class="content-section">
 
-          <h3 class="h3 service-title">Hobbies &amp; Interests</h3>
+          <h3 class="h3 section-title">Hobbies &amp; Interests</h3>
 
-          <ul class="service-list">
+          <ul class="card-grid">
 
-            <li class="service-item">
-              <div class="service-content-box">
-                <h4 class="h4 service-item-title">Cuban Salsa</h4>
-                <p class="service-item-text">
-                  I dance Cuban salsa, and one of my favourite things about it is the community. In Ljubljana (at least), it is as more about the people there and the time you spend together off the dance floor as it is about the dancing itself.
+            <li class="feature-card card">
+              <div class="feature-content">
+                <h4 class="h4 card-title">Cuban Salsa</h4>
+                <p class="card-text">
+                  I dance Cuban salsa, and one of my favourite things about it is the community. In Ljubljana (at least), it is as much about the people there and the time you spend together off the dance floor as it is about the dancing itself.
                 </p>
               </div>
             </li>
 
-            <li class="service-item">
-              <div class="service-content-box">
-                <h4 class="h4 service-item-title">Classical Guitar</h4>
-                <p class="service-item-text">
+            <li class="feature-card card">
+              <div class="feature-content">
+                <h4 class="h4 card-title">Classical Guitar</h4>
+                <p class="card-text">
                   I started playing classical guitar, and I am very much a beginner. For now, it is simply something I enjoy learning.
                 </p>
               </div>
             </li>
 
-            <li class="service-item">
-              <div class="service-content-box">
-                <h4 class="h4 service-item-title">Board Games</h4>
-                <p class="service-item-text">
+            <li class="feature-card card">
+              <div class="feature-content">
+                <h4 class="h4 card-title">Board Games</h4>
+                <p class="card-text">
                   I enjoy games that leave room for tactics and a bit of strategy, without requiring me to plan ten turns ahead. I like finding unconventional ways to score points or trying something bonkers just to see whether it works.
                 </p>
               </div>
             </li>
 
-            <li class="service-item">
-              <div class="service-content-box">
-                <h4 class="h4 service-item-title">Board Game Inserts</h4>
-                <p class="service-item-text">
+            <li class="feature-card card">
+              <div class="feature-content">
+                <h4 class="h4 card-title">Board Game Inserts</h4>
+                <p class="card-text">
                   Plastic baggies and badly organised boxes have frustrated me enough to start making my own inserts. So far, I have made two: one from laser-cut wood and another from foamcore. Along the way, I learned a little CAD, how to operate a laser cutter, and some handcrafting. I think there is an art to organising a box well; a good insert makes setting up a game a little more enjoyable. Mine are far from perfect, but they are certainly better than plastic baggies.
                 </p>
               </div>
